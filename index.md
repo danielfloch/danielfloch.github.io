@@ -1,13 +1,13 @@
 # Bienvenue sur le site de Daniel Floch
 Vous trouverez ici certains documents liés à mes activités d'enseignement
-## Exercices BoGe
-- [Exercises session 1](BoGeExosSéance1.pdf)
-- [Exercises session 2](BoGeExosSéance2.pdf)
-- [Exercises session 3](BoGeExosSéance3.pdf)
-- [Exercises session 4](BoGeExosSéance4.pdf)
-- [Exercises session 5](BoGeExosSéance5.pdf)
-- [Exercises session 6](BoGeExosSéance6.pdf)
-- [Exercises session 7](BoGeExosSéance7.pdf)
-- [Exercises session 8](BoGeExosSéance8.pdf)
-- [Exercises session 9](BoGeExosSéance9.pdf)
-- [Exercises session 10](BoGeExosSéance10.pdf)
+## Junior assistant in the Bachelor of Global Engineering of CentraleSupélec (2026-2027)
+- [Exercises session 1 (7/09/2026)](BoGeExosSéance1.pdf)/[Correction]
+- [Exercises session 2 (16/09/2026)](BoGeExosSéance2.pdf)
+- [Exercises session 3 (23/09/2026)](BoGeExosSéance3.pdf)
+- [Exercises session 4 (30/09/2026)](BoGeExosSéance4.pdf)
+- [Exercises session 5 (7/10/2026)](BoGeExosSéance5.pdf)
+- [Exercises session 6 (14/10/2026)](BoGeExosSéance6.pdf)
+- [Exercises session 7 (4/11/2026)](BoGeExosSéance7.pdf)
+- [Exercises session 8 (2/12/2026)](BoGeExosSéance8.pdf)
+- [Exercises session 9 (9/12/2026)](BoGeExosSéance9.pdf)
+- [Exercises session 10 (16/12/2026)](BoGeExosSéance10.pdf)
