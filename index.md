@@ -1,5 +1,9 @@
-# Bienvenue sur le site de Daniel Floch
-Vous trouverez ici certains documents liés à mes activités d'enseignement
+# Daniel Floch
+## About me
+I am currently a second-year student at the ENS Paris-Saclay. Apart from my courses, I also do some teaching activities.
+Professional email: daniel.floch@ens-paris-saclay
+## Personal documents
+## Teaching
 ## Junior assistant in the Bachelor of Global Engineering of CentraleSupélec (2026-2027)
 - [Exercises session 1 (7/09/2026)](BoGeExosSéance1.pdf) / [Correction](CorrectionSession1.pdf)
 - [Exercises session 2 (16/09/2026)](BoGeExosSéance2.pdf) / [Correction](CorrectionSession2.pdf)
