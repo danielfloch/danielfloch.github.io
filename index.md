@@ -4,7 +4,7 @@ I am currently a second-year student at the ENS Paris-Saclay. Apart from my cour
 Professional email: daniel.floch@ens-paris-saclay
 ## Personal documents
 ## Teaching
-## Junior assistant in the Bachelor of Global Engineering of CentraleSupélec (2026-2027)
+### Junior assistant in the Bachelor of Global Engineering of CentraleSupélec (2026-2027)
 - [Exercises session 1 (7/09/2026)](BoGeExosSéance1.pdf) / [Correction](CorrectionSession1.pdf)
 - [Exercises session 2 (16/09/2026)](BoGeExosSéance2.pdf) / [Correction](CorrectionSession2.pdf)
 - [Exercises session 3 (23/09/2026)](BoGeExosSéance3.pdf) / [Correction](CorrectionSession3.pdf)
