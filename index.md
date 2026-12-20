@@ -1,10 +1,14 @@
 # Daniel Floch
 ## About me
 I am currently a second-year student at the ENS Paris-Saclay. Apart from my courses, I also do some teaching activities.
+You can find my CV [here](CV_Daniel_Floch_English.pdf).
 Professional email: daniel.floch@ens-paris-saclay
-## Personal documents
+## Experiences of research
+In 2026, I have done a three-month-long internship at the Centre Borelli, in the ENS Paris-Saclay, dealing with algebraic-differential equations. You can find my memoir [here](Mémoire_stage_L3).
+In 2027, I will do a research project in Sundsvall, Sweden, dealing with differential topology and complex geometry.
 ## Teaching
 ### Junior assistant in the Bachelor of Global Engineering of CentraleSupélec (2026-2027)
+You can find the exercises given during the tutorials and their correction below.
 - [Exercises session 1 (7/09/2026)](BoGeExosSéance1.pdf) / [Correction](CorrectionSession1.pdf)
 - [Exercises session 2 (16/09/2026)](BoGeExosSéance2.pdf) / [Correction](CorrectionSession2.pdf)
 - [Exercises session 3 (23/09/2026)](BoGeExosSéance3.pdf) / [Correction](CorrectionSession3.pdf)
