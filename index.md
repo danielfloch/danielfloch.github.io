@@ -4,7 +4,7 @@ I am currently a second-year student at the ENS Paris-Saclay. Apart from my cour
 You can find my CV [here](CV_Daniel_Floch_English.pdf).
 Professional email: daniel.floch@ens-paris-saclay
 ## Experiences of research
-In 2026, I have done a three-month-long internship at the Centre Borelli, in the ENS Paris-Saclay, dealing with algebraic-differential equations. You can find my memoir [here](Mémoire_stage_L3).
+In 2026, I have done a three-month-long internship at the Centre Borelli, in the ENS Paris-Saclay, dealing with algebraic-differential equations. You can find my memoir [here](Mémoire_stage_L3.pdf).
 In 2027, I will do a research project in Sundsvall, Sweden, dealing with differential topology and complex geometry.
 ## Teaching
 ### Junior assistant in the Bachelor of Global Engineering of CentraleSupélec (2026-2027)
@@ -15,6 +15,8 @@ You can find the exercises given during the tutorials and their correction below
 - [Exercises session 4 (30/09/2026)](BoGeExosSéance4.pdf) / [Correction](CorrectionSession4.pdf)
 - [Exercises session 5 (7/10/2026)](BoGeExosSéance5.pdf) / [Correction](CorrectionSession5.pdf)
 - [Exercises session 6 (14/10/2026)](BoGeExosSéance6.pdf) / [Correction](CorrectionSession6.pdf)
+[Important focuses of the session 6 and personal advices for the midterm](Important_focuses-2.pdf)
+[A complement: a small course on density](Small_course_on_density.pdf)
 - [Exercises session 7 (4/11/2026)](BoGeExosSéance7.pdf) / [Correction](CorrectionSession7.pdf)
 - [Exercises session 8 (2/12/2026)](BoGeExosSéance8.pdf) / [Correction](CorrectionSession8.pdf)
 - [Exercises session 9 (9/12/2026)](BoGeExosSéance9.pdf) / [Correction](CorrectionSession9.pdf)
