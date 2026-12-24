@@ -20,4 +20,10 @@ You can find the exercises given during the tutorials and their correction below
 - [Exercises session 7 (4/11/2026)](BoGeExosSéance7.pdf) / [Correction](CorrectionSession7.pdf)
 - [Exercises session 8 (2/12/2026)](BoGeExosSéance8.pdf) / [Correction](CorrectionSession8.pdf)
 - [Exercises session 9 (9/12/2026)](BoGeExosSéance9.pdf) / [Correction](CorrectionSession9.pdf)
-- [Exercises session 10 (16/12/2026)](BoGeExosSéance10.pdf) / [Correction](CorrectionSession10.pdf)
+- [Exercises session 10 (16/12/2026)](BoGeExosSéance10.pdf) / [Correction](CorrectionSession10.pdf)  
+
+Some additional resources/links (in French):
+- [Christophe Bertault's website.](https://christophebertault.fr/cours-et-exercices/) The exercises and homeworks given are difficult, but some lecture documents are interesting to look at if you want more details or another point of view.
+- [Bibmath.](https://www.bibmath.net/ressources/index.php?action=affiche&quoi=mpsi/index) A selection of progressive exercises with corrections if you want to train.
+
+Keep in mind that these resources are meant to be used by students of *classe prépa*, therefore it is not perfectly adapted, but it is a possible complement.
