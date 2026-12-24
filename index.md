@@ -18,7 +18,7 @@ You can find the exercises given during the tutorials and their correction below
 [Important focuses of the session 6 and personal advices for the midterm](Important_focuses-2.pdf)  
 [A complement: a small course on density](Small_course_on_density.pdf)
 - [Exercises session 7 (4/11/2026)](BoGeExosSéance7.pdf) / [Correction](CorrectionSession7.pdf)
-- [Exercises session 8 (2/12/2026)](BoGeExosSéance8.pdf) / [Correction](CorrectionSession8.pdf)
+- [Exercises session 8 (2/12/2026)](BoGeExosSéance8.pdf) / [Correction](CorrectionSessions8and9.pdf)
 - [Exercises session 9 (9/12/2026)](BoGeExosSéance9.pdf) / [Correction](CorrectionSession9.pdf)
 - [Exercises session 10 (16/12/2026)](BoGeExosSéance10.pdf) / [Correction](CorrectionSession10.pdf)  
 
